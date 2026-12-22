@@ -114,3 +114,13 @@ The lab network has no uplink	Isolation
 Kali with both interfaces	Kali interfaces
 Kali pinging Ubuntu across lab	Ping
 Nmap scan of Metasploitable	Nmap
+Disclaimer
+
+This lab is for learning on my own machines only. The vulnerable VM should never be connected to a real network, and these tools shouldn't be used on anything you don't own or have permission to test.
+
+References
+Kali Linux: Import a Pre-Made QEMU VM and Downloads
+Rapid7: Metasploitable 2 and the Exploitability Guide
+Ubuntu: Server Download and Release Checksums
+Arch Wiki: virt-manager
+OWASP: Metasploitable 2 entry, which has guidance on keeping it away from hostile networks
